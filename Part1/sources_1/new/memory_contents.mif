@@ -1,0 +1,8 @@
+@3000 2004  ; LD R0, #4 → loads 0xFFFF into R0
+@3001 6100  ; LDR R1, R0, #0 → loads from 0xFFFF (switches)
+@3002 7010  ; STR R1, R0, #0 → stores to 0xFFFF (HEX display)
+@3003 D000  ; HALT
+@3004 FFFF  ; Constant at memory[0x3004] = 0xFFFF
+
+
+
